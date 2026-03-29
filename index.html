@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sameeksha</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffe0e0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* CENTER TEXT */
+.container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+h1 {
+    font-size: 3em;
+    color: #ff4081;
+    font-family: "Brush Script MT", cursive;
+    font-style: italic;
+}
+
+p {
+    font-size: 1.5em;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* CONFETTI */
+.confetti {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    top: -10px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+
+/* BALLOONS */
+.balloon {
+    position: absolute;
+    width: 50px;
+    height: 70px;
+    border-radius: 50%;
+    animation: floatUp 6s linear infinite;
+    z-index: 1;
+}
+
+/* Balloon string */
+.balloon::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 60px;
+    background: #555;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+}
+
+/* Floating animation */
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh);
+    }
+    100% {
+        transform: translateY(-120px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Happy Birthday Samiksha! 🎉</h1>
+    <p>
+        Happy Birthday Undir 🐭! You are the best person I've ever met.
+        We fight,we laugh , we go crazy 🤣🤣🤣🤣(hahahahah) , but still you are my favorite.
+        i wish you never change and always be the same ❤️. 
+    </p>
+</div>
+
+<!-- CONFETTI (different colors) -->
+<script>
+for (let i = 0; i < 40; i++) {
+    let confetti = document.createElement("div");
+    confetti.className = "confetti";
+
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.animationDuration = (2 + Math.random() * 3) + "s";
+
+    let colors = ["#ff4081", "#ffeb3b", "#4caf50", "#2196f3", "#ff9800", "#9c27b0"];
+    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+
+    document.body.appendChild(confetti);
+}
+</script>
+
+<!-- BALLOONS -->
+<div class="balloon" style="left:10%; background:#ff4d6d; animation-duration:6s;"></div>
+<div class="balloon" style="left:30%; background:#4dabf7; animation-duration:7s;"></div>
+<div class="balloon" style="left:50%; background:#69db7c; animation-duration:5s;"></div>
+<div class="balloon" style="left:70%; background:#ffd43b; animation-duration:6.5s;"></div>
+<div class="balloon" style="left:85%; background:#b197fc; animation-duration:7.5s;"></div>
+
+</body>
+</html>
